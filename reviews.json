@@ -1,0 +1,9 @@
+[
+  {"date": "2024-06-01", "review": "Delivery guy was rude"},
+  {"date": "2024-06-01", "review": "Food arrived cold"},
+
+  {"date": "2024-06-02", "review": "App keeps crashing"},
+  {"date": "2024-06-02", "review": "Delivery was very late"},
+
+  {"date": "2024-06-03", "review": "Food tasted stale"}
+]
